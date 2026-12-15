@@ -2606,13 +2606,6 @@
     ethers "^6.13.2"
     https-proxy-agent "^7.0.5"
 
-"@dodoex/dodo-contract-request@^1.35.0":
-  version "1.35.0"
-  resolved "https://registry.yarnpkg.com/@dodoex/dodo-contract-request/-/dodo-contract-request-1.35.0.tgz#26af33751e7f898eafbbcd3270f6a6fe57878960"
-  integrity sha512-AEMlymNNLQkS3P2V6XwonHi4o9FvsZ+BdhdYdIQS/NQHy/M3XQ9ZslA1c87E1/KJW4gX5575V5XmlOxNn3X11w==
-  dependencies:
-    typescript "^5"
-
 "@dodoex/dodo-contract-request@^1.36.0":
   version "1.36.0"
   resolved "https://registry.yarnpkg.com/@dodoex/dodo-contract-request/-/dodo-contract-request-1.36.0.tgz#331a2550fb78090c031c6a2f333c5d8508543428"
