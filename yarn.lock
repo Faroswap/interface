@@ -2563,10 +2563,10 @@
     viem "^1.19.11"
     wagmi "^1.4.12"
 
-"@dodoex/api@3.9.0-alpha.4", "@dodoex/api@^3.9.0-alpha.4":
-  version "3.9.0-alpha.4"
-  resolved "https://registry.yarnpkg.com/@dodoex/api/-/api-3.9.0-alpha.4.tgz#a5981eb49bdea14e083c5705f9af2d5a83a94327"
-  integrity sha512-FTF5GV2+hOfJuRYjPwVD6oWA2C4LmH9+H2AQgomwJakr9kWVce/PZByBmuegGamEVqR7fyxVUVTLmKWlaRvMyQ==
+"@dodoex/api@3.8.0", "@dodoex/api@^3.8.0":
+  version "3.8.0"
+  resolved "https://registry.yarnpkg.com/@dodoex/api/-/api-3.8.0.tgz#f5e5e73d653ee3ec71dc296168dcdfd8468c3a6a"
+  integrity sha512-ik5I5VZVaeLHOjRCU2n/DxNbBHwrowXgZIpg2ngk5tfiuu/uMk9vUXdPLxFX/5hwcQcUmJQiSM4659ypdINAMQ==
   dependencies:
     "@ethersproject/abi" "^5.7.0"
     "@ethersproject/properties" "^5.7.0"
@@ -2693,13 +2693,13 @@
     json-rpc-engine "^6.1.0"
     viem "^2.13.7"
 
-"@dodoex/widgets@3.20.0-alpha.19":
-  version "3.20.0-alpha.19"
-  resolved "https://registry.yarnpkg.com/@dodoex/widgets/-/widgets-3.20.0-alpha.19.tgz#1368d3a3bf677b94204dadb84963c4a2661b33b7"
-  integrity sha512-esn+LM9QuWrtLxOhRCAF0ihcCjJxQbTP7De8W2IsKTY5ZPeH+bC0PBw/p0yyGANmx7u+2MleMicqg3Lg9qtBXg==
+"@dodoex/widgets@3.20.1":
+  version "3.20.1"
+  resolved "https://registry.yarnpkg.com/@dodoex/widgets/-/widgets-3.20.1.tgz#563e3c7574f82ae64f79d47f18b1d29e2a8ab456"
+  integrity sha512-8xHziFkxt0kk/Uk92la3YHke5muGt9JJln+W2wsUCUC5VNz/mCK79g0MDxZEBof3/d6s/VqADPqdmqlmQ27ziA==
   dependencies:
     "@babel/runtime" "^7.17.0"
-    "@dodoex/api" "^3.9.0-alpha.4"
+    "@dodoex/api" "^3.8.0"
     "@dodoex/components" "^3.3.0"
     "@dodoex/contract-request" "^1.3.0"
     "@dodoex/dodo-contract-request" "^1.36.0"
